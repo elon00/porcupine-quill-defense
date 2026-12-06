@@ -1,0 +1,8 @@
+import LeanVerify.Refinement
+namespace LeanVerify
+#print axioms porcupine_quill_defense_reentrancy_blocked
+#print axioms porcupine_quill_defense_underpaid_rejected
+#print axioms porcupine_quill_defense_zero_owner_rejected
+#print axioms porcupine_quill_defense_mint_preserves_cap
+#print axioms porcupine_quill_defense_mint_conserves_supply_diff
+end LeanVerify
